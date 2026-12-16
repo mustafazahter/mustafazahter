@@ -19,26 +19,26 @@
 
 | state | repo | lang | commits (12 mo) | last push |
 |:-:|---|---|--:|--:|
-| 🟢 R | [`naya`](https://github.com/mustafazahter/naya) | Dart | 235 | 1d08h ago |
-| 🟡 S | [`komuta-mt5-trader`](https://github.com/mustafazahter/komuta-mt5-trader) | Python | 111 | 15d00h ago |
-| ⚫ Z | [`hsd-mtu-site`](https://github.com/mustafazahter/hsd-mtu-site) | TypeScript | 61 | 238d04h ago |
-| 🟡 S | [`km-ai`](https://github.com/mustafazahter/km-ai) | Python | 54 | 15d00h ago |
-| 🟡 S | [`komuta-stack-ui`](https://github.com/mustafazahter/komuta-stack-ui) | Python | 42 | 15d00h ago |
-| ⚫ Z | [`VectorTwin`](https://github.com/mustafazahter/VectorTwin) | Python | 38 | 140d04h ago |
-| ⚫ Z | [`ai-cv-maker`](https://github.com/mustafazahter/ai-cv-maker) | TypeScript | 34 | 298d04h ago |
-| 🟡 S | [`komuta-stack-spec`](https://github.com/mustafazahter/komuta-stack-spec) | Python | 33 | 15d00h ago |
-| 🟡 S | [`komuta-stack-kit`](https://github.com/mustafazahter/komuta-stack-kit) | Python | 27 | 15d00h ago |
-| 🟢 R | [`h3-studio`](https://github.com/mustafazahter/h3-studio) | HTML | 17 | 2d02h ago |
-| ⚫ Z | [`c-sharp-oop-masterclass`](https://github.com/mustafazahter/c-sharp-oop-masterclass) | TypeScript | 15 | 95d08h ago |
-| ⚫ Z | [`algo-lab`](https://github.com/mustafazahter/algo-lab) | JavaScript | 15 | 119d01h ago |
-| 🟢 R | [`mustafazahter`](https://github.com/mustafazahter/mustafazahter) | Python | 11 | 1d03h ago |
-| ⚫ Z | [`gomulu-sistemler-ve-pic-programlama`](https://github.com/mustafazahter/gomulu-sistemler-ve-pic-programlama) | TypeScript | 11 | 195d12h ago |
-| ⚫ Z | [`komuta-n8n-template`](https://github.com/mustafazahter/komuta-n8n-template) | Dockerfile | 0 | 112d07h ago |
-| ⚫ Z | [`bilgisayar-mimarisi-notlari`](https://github.com/mustafazahter/bilgisayar-mimarisi-notlari) | HTML | 0 | 394d09h ago |
-| ⚫ Z | [`circor_proje`](https://github.com/mustafazahter/circor_proje) | Jupyter Notebook | 0 | 602d07h ago |
-| ⚫ Z | [`disease-diagnosis-with-heart-sound`](https://github.com/mustafazahter/disease-diagnosis-with-heart-sound) | Python | 0 | 606d03h ago |
-| ⚫ Z | [`deneme`](https://github.com/mustafazahter/deneme) | - | 0 | 984d14h ago |
-| ⚫ Z | [`android`](https://github.com/mustafazahter/android) | - | 0 | 3746d05h ago |
+| 🟢 R | [`naya`](https://github.com/mustafazahter/naya) | Dart | 235 | 1d23h ago |
+| 🟡 S | [`komuta-mt5-trader`](https://github.com/mustafazahter/komuta-mt5-trader) | Python | 111 | 15d15h ago |
+| ⚫ Z | [`hsd-mtu-site`](https://github.com/mustafazahter/hsd-mtu-site) | TypeScript | 61 | 238d19h ago |
+| 🟡 S | [`km-ai`](https://github.com/mustafazahter/km-ai) | Python | 54 | 15d15h ago |
+| 🟡 S | [`komuta-stack-ui`](https://github.com/mustafazahter/komuta-stack-ui) | Python | 42 | 15d15h ago |
+| ⚫ Z | [`VectorTwin`](https://github.com/mustafazahter/VectorTwin) | Python | 38 | 140d19h ago |
+| ⚫ Z | [`ai-cv-maker`](https://github.com/mustafazahter/ai-cv-maker) | TypeScript | 34 | 298d19h ago |
+| 🟡 S | [`komuta-stack-spec`](https://github.com/mustafazahter/komuta-stack-spec) | Python | 33 | 15d15h ago |
+| 🟡 S | [`komuta-stack-kit`](https://github.com/mustafazahter/komuta-stack-kit) | Python | 27 | 15d15h ago |
+| 🟢 R | [`h3-studio`](https://github.com/mustafazahter/h3-studio) | HTML | 17 | 2d17h ago |
+| ⚫ Z | [`c-sharp-oop-masterclass`](https://github.com/mustafazahter/c-sharp-oop-masterclass) | TypeScript | 15 | 95d23h ago |
+| ⚫ Z | [`algo-lab`](https://github.com/mustafazahter/algo-lab) | JavaScript | 15 | 119d16h ago |
+| 🟢 R | [`mustafazahter`](https://github.com/mustafazahter/mustafazahter) | Python | 11 | 15h16m ago |
+| ⚫ Z | [`gomulu-sistemler-ve-pic-programlama`](https://github.com/mustafazahter/gomulu-sistemler-ve-pic-programlama) | TypeScript | 11 | 196d03h ago |
+| ⚫ Z | [`komuta-n8n-template`](https://github.com/mustafazahter/komuta-n8n-template) | Dockerfile | 0 | 112d22h ago |
+| ⚫ Z | [`bilgisayar-mimarisi-notlari`](https://github.com/mustafazahter/bilgisayar-mimarisi-notlari) | HTML | 0 | 395d00h ago |
+| ⚫ Z | [`circor_proje`](https://github.com/mustafazahter/circor_proje) | Jupyter Notebook | 0 | 602d22h ago |
+| ⚫ Z | [`disease-diagnosis-with-heart-sound`](https://github.com/mustafazahter/disease-diagnosis-with-heart-sound) | Python | 0 | 606d18h ago |
+| ⚫ Z | [`deneme`](https://github.com/mustafazahter/deneme) | - | 0 | 985d05h ago |
+| ⚫ Z | [`android`](https://github.com/mustafazahter/android) | - | 0 | 3746d20h ago |
 
 </details>
 <!-- PROCS:END -->
